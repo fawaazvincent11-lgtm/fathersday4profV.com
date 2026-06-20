@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Father's Day</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Happy Father's Day</h1>
+    <p class="tag">Celebrate the dads, mentors, and father-figures in your life.</p>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <h2>Make it special</h2>
+        <p>Write a short message below and click "Create Card" to preview a sharable Father's Day card.</p>
+        <textarea id="message" placeholder="Write your message here..." rows="4"></textarea>
+        <div class="controls">
+          <input id="from" placeholder="— from" />
+          <button id="create">Create Card</button>
+        </div>
+      </div>
+
+      <div id="preview" class="preview hidden">
+        <div class="card">
+          <h3>Happy Father's Day</h3>
+          <p id="card-message"></p>
+          <p class="from" id="card-from"></p>
+        </div>
+        <div class="share">
+          <button id="save">Save to device</button>
+          <button id="clear">Clear</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="ideas">
+      <h2>Gift & celebration ideas</h2>
+      <ul>
+        <li>Cook his favorite meal</li>
+        <li>Make a memory photo album</li>
+        <li>Plan a walk or outing together</li>
+        <li>Give a handwritten card</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Built with ❤️ for Father's Day</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
